@@ -924,23 +924,119 @@ button { padding:6px 10px; margin:3px; cursor:pointer; }
 </div>
 </section>
 <section>
-<h2>Red Lamp Monitoring</h2><div class="check">
-<div class="question"><span class="qnum">69</span> Simulate one red lamp failure. Check for additional intergreen if configured.</div>
+<h2>MOVA</h2>
+<div class="check">
+<div class="question"><span class="qnum">69</span> MOVA licence
+<span class="sub-question-text">• Check installation has enabling licence loaded and that is individual to site (not temporary).<br/>• Note licence number/reference.</span>
+</div>
 <div class="answer">
-<label><input name="q_69_162" type="radio" value="YES"/> YES</label>
-<label><input name="q_69_162" type="radio" value="NO"/> NO</label>
-<label><input name="q_69_162" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_69_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_69_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_69_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">70</span> Check CRB / start up mode:
+<span class="sub-question-text">• Switch Controller to normal, then watch CRB on MOVA display: Check it shows “active”.<br/>• Switch Controller to manual or manually selected VA or fixed time, CRB should change state to “inactive”.<br/>• If feasible and safe to do so, restart the controller and check the mode it returns to (i.e. if meant to run MOVA), and if CRB returns to active.</span>
+</div>
+<div class="answer">
+<label><input name="q_70_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_70_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_70_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">71</span> Check Force and reply bits:
+<span class="sub-question-text">• Manually control stages by sending MOVA force bits. Ensure correct controller stage for each force. Do this at time that a change is not otherwise expected, to ensure it is the force bit which makes the change. Ensure the safety of vehicles and pedestrians is prioritised for this test.<br/>• Check stage confirms: Each stage receives the correct confirm.<br/>• Check phase confirms.</span>
+</div>
+<div class="answer">
+<label><input name="q_71_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_71_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_71_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">72</span> MOVA successfully completes warm up procedure, takes control and stays on (if main method of control).
+</div>
+<div class="answer">
+<label><input name="q_72_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_72_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_72_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">73</span> When MOVA is operational:
+<span class="sub-question-text">• Check the Manual Panel to ensure the appropriate LED is on when MOVA is running.<br/>• Check all pedestrian demands are satisfied.<br/>• Stays permanently in MOVA mode/control when supposed to.<br/>• MOVA operation is acceptable.</span>
+</div>
+<div class="answer">
+<label><input name="q_73_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_73_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_73_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">74</span> Check MOVA detection (including pedestrians) within MOVA Comms or web interface using laptop.
+</div>
+<div class="answer">
+<label><input name="q_74_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_74_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_74_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">75</span> If MOVA operation is not validated to a sufficient degree at SAT, then the controller is to be left in a fully validated mode of operation.
+</div>
+<div class="answer">
+<label><input name="q_75_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_75_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_75_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+<div class="check">
+<div class="question"><span class="qnum">76</span> Before leaving site, check:
+<span class="sub-question-text">• Check MOVA Error Log remains clear.<br/>• OMU/OTU clock and (if applicable) MOVA clock is correct.<br/>• Ensure latest version of dataset is saved (offsite), ensure this is loaded onto Site Files on N:drive. at earliest opportunity. If applicable make a note of the checksum reference and save this reference in site files (a notepad message in the configuration folder).</span>
+</div>
+<div class="answer">
+<label><input name="q_76_mova" type="radio" value="YES"/> YES</label>
+<label><input name="q_76_mova" type="radio" value="NO"/> NO</label>
+<label><input name="q_76_mova" type="radio" value="N/A"/> N/A</label>
+</div>
+<label class="comment-label">Additional comments:</label>
+<textarea placeholder="Enter notes here:" rows="2"></textarea>
+</div>
+</section>
+<section>
+<h2>Red Lamp Monitoring</h2><div class="check">
+<div class="question"><span class="qnum">77</span> Simulate one red lamp failure. Check for additional intergreen if configured.</div>
+<div class="answer">
+<label><input name="q_77_162" type="radio" value="YES"/> YES</label>
+<label><input name="q_77_162" type="radio" value="NO"/> NO</label>
+<label><input name="q_77_162" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
 </div>
 
 <div class="check">
-<div class="question"><span class="qnum">70</span> Simulate two red lamp failures on each approach to check controller shuts down with RLM failure</div>
+<div class="question"><span class="qnum">78</span> Simulate two red lamp failures on each approach to check controller shuts down with RLM failure</div>
 <div class="answer">
-<label><input name="q_70_170" type="radio" value="YES"/> YES</label>
-<label><input name="q_70_170" type="radio" value="NO"/> NO</label>
-<label><input name="q_70_170" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_78_170" type="radio" value="YES"/> YES</label>
+<label><input name="q_78_170" type="radio" value="NO"/> NO</label>
+<label><input name="q_78_170" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
@@ -948,41 +1044,41 @@ button { padding:6px 10px; margin:3px; cursor:pointer; }
 </section>
 <section><h2>Miscellaneous</h2>
 <div class="check">
-<div class="question"><span class="qnum">71</span> Installation Contractor to submit cable test results/schematic cable diagram if requested by Engineer.</div>
+<div class="question"><span class="qnum">79</span> Installation Contractor to submit cable test results/schematic cable diagram if requested by Engineer.</div>
 <div class="answer">
-<label><input name="q_71_180" type="radio" value="YES"/> YES</label>
-<label><input name="q_71_180" type="radio" value="NO"/> NO</label>
-<label><input name="q_71_180" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_79_180" type="radio" value="YES"/> YES</label>
+<label><input name="q_79_180" type="radio" value="NO"/> NO</label>
+<label><input name="q_79_180" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
 </div>
 <div class="check">
-<div class="question"><span class="qnum">72</span> Installation Contractor to submit a Earth Loop Impedance (ELI) test certificate. (Signals MUST NOT be left on unless this document is provided).</div>
+<div class="question"><span class="qnum">80</span> Installation Contractor to submit a Earth Loop Impedance (ELI) test certificate. (Signals MUST NOT be left on unless this document is provided).</div>
 <div class="answer">
-<label><input name="q_72_181" type="radio" value="YES"/> YES</label>
-<label><input name="q_72_181" type="radio" value="NO"/> NO</label>
-<label><input name="q_72_181" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_80_181" type="radio" value="YES"/> YES</label>
+<label><input name="q_80_181" type="radio" value="NO"/> NO</label>
+<label><input name="q_80_181" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
 </div>
 <div class="check">
-<div class="question"><span class="qnum">73</span> Installation Contractor to submit a Take Over Certificate. (Signals MUST NOT be left on unless this is provided).</div>
+<div class="question"><span class="qnum">81</span> Installation Contractor to submit a Take Over Certificate. (Signals MUST NOT be left on unless this is provided).</div>
 <div class="answer">
-<label><input name="q_73_182" type="radio" value="YES"/> YES</label>
-<label><input name="q_73_182" type="radio" value="NO"/> NO</label>
-<label><input name="q_73_182" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_81_182" type="radio" value="YES"/> YES</label>
+<label><input name="q_81_182" type="radio" value="NO"/> NO</label>
+<label><input name="q_81_182" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
 </div>
 <div class="check">
-<div class="question"><span class="qnum">74</span> Photos of the completed site are to be taken for site records. Photos are to include each approach, the inside of the controller and any snagged or missing items.</div>
+<div class="question"><span class="qnum">82</span> Photos of the completed site are to be taken for site records. Photos are to include each approach, the inside of the controller and any snagged or missing items.</div>
 <div class="answer">
-<label><input name="q_74_183" type="radio" value="YES"/> YES</label>
-<label><input name="q_74_183" type="radio" value="NO"/> NO</label>
-<label><input name="q_74_183" type="radio" value="N/A"/> N/A</label>
+<label><input name="q_82_183" type="radio" value="YES"/> YES</label>
+<label><input name="q_82_183" type="radio" value="NO"/> NO</label>
+<label><input name="q_82_183" type="radio" value="N/A"/> N/A</label>
 </div>
 <label class="comment-label">Additional comments:</label>
 <textarea placeholder="Enter notes here:" rows="2"></textarea>
